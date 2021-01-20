@@ -6,7 +6,7 @@
 
 - Foco nessa versão é criar o MVP de uma agenda simples para manicure.
 
-## Etapas da versão alpha
+### Etapas da versão alpha
 
 - Cadastrar usuário
 - Autenticação JWT
