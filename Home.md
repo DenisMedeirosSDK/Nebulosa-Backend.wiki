@@ -5,8 +5,8 @@
 ### Versão Alpha
 
 - Foco nessa versão é criar o MVP de uma agenda simples para manicure.
-- Criar um novo usuário.
-- Agendar um horário.
+
+## Etapas da versão alpha
 
 - Cadastrar usuário
 - Autenticação JWT
