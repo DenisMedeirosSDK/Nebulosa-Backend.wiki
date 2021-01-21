@@ -4,6 +4,28 @@
 
 - Framework node - [Express JS](https://expressjs.com/pt-br/)
 
+- Banco de dados - [SQLite](https://www.sqlite.org/index.html)
+
+- ORM/Query build - [Knex](http://knexjs.org/)
+
+## Tecnologias usada na Nebulosa versão beta
+
+- Linguagem de programação - [Typescript](https://www.typescriptlang.org/)
+
+- Framework node - [Express JS](https://expressjs.com/pt-br/)
+
+- Banco de dados - [PostgreSQL](https://www.postgresql.org/)
+
+- ORM - [TypeORM](https://typeorm.io/#/)
+
+- Testes da framework - [Jest](https://jestjs.io/)
+
+## Tecnologias usada na Nebulosa versão Release candidate
+
+- Linguagem de programação - [Typescript](https://www.typescriptlang.org/)
+
+- Framework node - [Express JS](https://expressjs.com/pt-br/)
+
 - Banco de dados - [PostgreSQL](https://www.postgresql.org/)
 
 - ORM - [TypeORM](https://typeorm.io/#/)
