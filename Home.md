@@ -7,7 +7,7 @@
 
 - Foco nessa versão é criar o MVP de uma agenda simples para manicure onde será mostrado os horários que a profissional ira trabalha.
 
-### Etapas da versão alpha
+### Etapas da versão alpha - 1.0.0
 
 **Profissional**
 
@@ -24,7 +24,7 @@
 - Filtrar usuário por [serviço, dia e horário]
 - Entrar em contato
 
-### Versão Beta
+### Versão Beta - 2.0.0
 
 - Foco nessa versão é criar o MVP de uma agenda simples para manicure.
 
@@ -41,19 +41,19 @@
 - Listar usuários
 - Listar agendamento
 
-### Versão final
+### Versão Release candidate - 3.0.0
 
-- Foco nessa versão é criar o MVP de uma agenda simples para manicure.
+- Foco nessa versão é criar o MVP de uma agenda avançada para manicure.
 
-### Etapas da versão final
+### Etapas da versão Release candidate
 
 - Cadastrar usuário
 - Autenticação JWT
-- Cadastrar serviço
-- Cadastrar horários
-- Listar horário de trabalho
+- Autenticação social
+- OAuth 2
+- Listar horário disponíveis
 - Criar um novo agendamento
-- Envio de avatar
+- Envio/Armazenamento de avatar
 - Mudar senha
 - Listar usuários
 - Listar agendamento
