@@ -4,7 +4,7 @@
 
 - Framework node - [Express JS](https://expressjs.com/pt-br/)
 
-- Banco de dados - [SQLite](https://www.sqlite.org/index.html)
+- Banco de dados - [SQLite3](https://www.sqlite.org/index.html)
 
 - ORM/Query build - [Knex](http://knexjs.org/)
 
