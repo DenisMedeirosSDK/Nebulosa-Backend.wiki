@@ -3,11 +3,11 @@
 - Nebulosa é um projeto que busca centralizar profissionais autônomos do ramo de beleza para que possam conseguir novos clientes.
 [Telas do projeto](https://www.figma.com/file/hSPw1LiC2sFg5rOFA7ifQV/Nebulosa?node-id=0%3A1)
 
-### Versão Alpha
+### Versão Alpha - 1.0.0
 
 - Foco nessa versão é criar o MVP de uma agenda simples para manicure onde será mostrado os horários que a profissional ira trabalha.
 
-### Etapas da versão alpha - 1.0.0
+### Etapas da versão alpha
 
 **Profissional**
 
