@@ -1,4 +1,4 @@
-## Tecnologias usada na Nebulosa versão alpha
+## Tecnologias usada na Nebulosa versão alpha - 1.0.0
 
 - Linguagem de programação - [Typescript](https://www.typescriptlang.org/)
 
@@ -8,7 +8,7 @@
 
 - ORM/Query build - [Knex](http://knexjs.org/)
 
-## Tecnologias usada na Nebulosa versão beta
+## Tecnologias usada na Nebulosa versão beta - 2.0.0
 
 - Linguagem de programação - [Typescript](https://www.typescriptlang.org/)
 
@@ -20,7 +20,7 @@
 
 - Testes da framework - [Jest](https://jestjs.io/)
 
-## Tecnologias usada na Nebulosa versão Release candidate
+## Tecnologias usada na Nebulosa versão Release candidate - 3.0.0
 
 - Linguagem de programação - [Typescript](https://www.typescriptlang.org/)
 
