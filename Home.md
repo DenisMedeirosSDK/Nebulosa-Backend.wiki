@@ -5,7 +5,7 @@
 
 ### Versão Alpha - 1.0.0
 
-- Foco nessa versão é criar o MVP de uma agenda simples para manicure onde será mostrado os horários que a profissional ira trabalha.
+- Foco nessa versão é criar o PROTÓTIPO de uma agenda simples para manicure onde será mostrado os horários que a profissional ira trabalha.
 
 ### Etapas da versão alpha
 
@@ -40,6 +40,7 @@
 - Mudar senha
 - Listar usuários
 - Listar agendamento
+- Listagem baseada na distancia do cliente para o profissional
 
 ### Versão Release candidate - 3.0.0
 
