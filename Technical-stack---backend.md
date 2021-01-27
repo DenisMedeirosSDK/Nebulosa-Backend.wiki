@@ -14,7 +14,7 @@
 
 - Framework node - [Express JS](https://expressjs.com/pt-br/)
 
-- Banco de dados - [MongoDB](https://www.postgresql.org/)
+- Banco de dados - [MongoDB](http://mongodb.com/)
 
 - ORM - [TypeORM](https://typeorm.io/#/)
 
