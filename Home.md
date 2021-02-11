@@ -2,6 +2,7 @@
 
 - Nebulosa é um projeto que busca centralizar profissionais autônomos do ramo de beleza para que possam conseguir novos clientes.
 [Telas do projeto](https://www.figma.com/file/hSPw1LiC2sFg5rOFA7ifQV/Nebulosa?node-id=0%3A1)
+[Documentação escrita](https://docs.google.com/document/d/14gkFMtE2DgaNXbLTMk6xCaCGvrO642jsdlUIybs4nDY/edit?usp=sharing)
 
 ### Versão Alpha - 1.0.0
 
