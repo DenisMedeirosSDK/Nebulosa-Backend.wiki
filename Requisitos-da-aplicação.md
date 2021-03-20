@@ -43,17 +43,106 @@ Listar o total de usuário cadastrados na aplicação.
 
 ### Requisito funcionais
 
-- Devera ser possível o usuário se cadastrar.
-- Deverá ser possível fazer login.
-- Deverá ser possível cadastrar um serviço e horários.
-- Deverá ser possível listar os usuários cadastrado na aplicação.
-- Deverá ser possível filtros de listagem
-  - Por dia da semana
-  - Horário
-- Deverá ser possível atualizar o perfil
-- Deverá ser possível recuperar a senha
-- Deverá ser possível salvar arquivo no disco
-  - Foto de perfil
+**Cadastro de usuário**
+Requisitos funcionais
+* O usuário deve fornecer e-mail e senha para se cadastrar
+
+Requisitos não funcionais
+
+* Persistir os dados em Postgresql
+* Validação dos dados recebidos
+
+Regras de negócio
+
+* Não deve ser possível se cadastrar com um e-mail já existente
+* Deve ser enviado um e-mail de confirmação de cadastro
+* A senha do usuário cadastrado deve ser criptografada
+
+**Atualizar perfil**
+
+Requisitos funcionais
+
+* O usuário deve estar autenticado para atualizar seu perfil
+
+Requisitos não funcionais
+
+* Deve ser permitido atualizar nome, senha
+
+Regras de negócio
+
+* Não deve ser permitido atualizar o perfil para um já existente
+* Apenas o dono da conta poderá atualizar seu perfil
+
+**Autenticação**
+
+Requisitos funcionais
+* Deve ser possível a autenticação do usuário
+* O usuário deve fornecer e-mail e senha para se autenticar
+
+Requisitos não funcionais
+
+* Utilizar JWT Token para a autenticação
+
+Regras de negócio
+
+* Apenas o usuário cadastrado poderá se autenticar
+
+**Recuperação de senha**
+
+Requisitos funcionais
+
+* O usuário deve fornecer e-mail para receber comunicado de recuperação de senha
+* Deve ser enviado um e-mail com instruções para troca de senha
+
+Requisitos não funcionais
+
+* Deve ser enviado um Token JWT para a confirmação de recuperação de senha
+
+Regras de negócio
+
+* Apenas o usuário cadastrado deve solicitar uma recuperação de senha
+* Deve ser enviado um Token de recuperação
+* Token deve expirar em 3 minutos
+* O usuário deve fornecer uma nova senha
+* A nova senha deve ser criptografada
+
+**Painel do prestador**
+
+Requisitos funcionais
+
+* O usuário deve poder listar seus agendamentos com filtros de dia e mês
+* O usuário deve receber uma notificação para cada nova requisição de serviço
+* O usuário deve poder definir o preço de seu serviço
+* O usuário deve poder definir o tempo do seu serviço
+
+Requisitos não funcionais
+
+* A notificação deve ser enviada em tempo real com Socket.IO
+* A notificação deve ser armazenada em um banco de dados
+
+Regras de negócio
+
+* O usuário deve poder listar todos seus agendamentos
+* A notificação deve ter um status de lida e não lida
+
+**Painel do cliente**
+
+Requisitos funcionais
+
+* O usuário deve poder listar todos os prestadores de serviço cadastrados
+* O usuário deve poder listar com filtros de horário e dia.
+* O usuário deve poder realizar um novo agendamento com um prestador
+
+Requisitos não funcionais
+
+* A listagem de prestadores deve ser armazenadas em cache
+
+Regras de negócio
+
+* O usuário não pode agendar em um horário já ocupado
+* O usuário não pode agendar em um horário que já passou
+* O usuário não pode agendar serviços consigo mesmo
+
 
 * * *
 ### Criação de usuário - Tabela
